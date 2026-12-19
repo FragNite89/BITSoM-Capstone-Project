@@ -1,5 +1,5 @@
 # Part A: load the raw extract, record the fingerprint, clean it with the pinned rules
-# and write outputs/fingerprint.txt and outputs/part_a_results.txt.
+# and write outputs/fingerprint.txt, outputs/part_a_results.txt and outputs/part_a_is_chain_check.txt.
 # Run from the repository root: python3 code/part_a.py
 import sys
 sys.path.insert(0, ".")
@@ -132,7 +132,10 @@ if __name__ == "__main__":
     with open("outputs/part_a_results.txt", "w") as f:
         for key, value in res.items():
             f.write(key + " = " + fmt(value) + "\n")
+    # the is_chain count is not a Part A key, so it goes to stdout and its own small file
+    with open("outputs/part_a_is_chain_check.txt", "w") as f:
+        f.write("is_chain_not_exactly_yes_or_no = " + fmt(chain_bad) + "\n")
     for line in fp:
         print(line)
     print("is_chain values other than exactly Yes or No (de-duplicated rows) =", chain_bad)
-    print("outputs/fingerprint.txt and outputs/part_a_results.txt written")
+    print("outputs/fingerprint.txt, outputs/part_a_results.txt and outputs/part_a_is_chain_check.txt written")

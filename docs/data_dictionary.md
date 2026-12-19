@@ -1,6 +1,6 @@
 # Data dictionary: data/restaurants_raw.csv
 
-Defect counts come from outputs/part_a_results.txt, all taken after removing the 45 exact duplicate rows (duplicate_rows) and before any replacement. The is_chain count comes from the stdout of code/part_a.py, which counts de-duplicated rows whose value is anything other than exactly Yes or No.
+Defect counts come from outputs/part_a_results.txt, all taken after removing the 45 exact duplicate rows (duplicate_rows) and before any replacement. The is_chain count is printed by code/part_a.py and saved in outputs/part_a_is_chain_check.txt; it counts de-duplicated rows whose value is anything other than exactly Yes or No.
 
 | table | column | meaning | unit or allowed values | owning team | data-quality risk |
 |---|---|---|---|---|---|
@@ -12,4 +12,4 @@ Defect counts come from outputs/part_a_results.txt, all taken after removing the
 | restaurants_raw | rating | Average customer rating | 0 to 5, one decimal | Restaurant Quality and Ratings | 109 blank ratings (blank_rating), filled with 4.0911 (mean_rating_observed), and 14 impossible ratings above 5 (impossible_rating), typed as 45 instead of 4.5, replaced by 4.1000 (median_valid_rating). |
 | restaurants_raw | rating_count | Number of ratings behind rating | Whole number, at least 5 | Restaurant Quality and Ratings | The column is never cleaned or used as a weight, so a rating built on very few reviews counts the same as one built on thousands; a blank rating also keeps its rating_count, so the count does not describe the mean-filled value. |
 | restaurants_raw | monthly_orders | Orders received in one month | Whole number of orders, 0 or more | Order Analytics | 13 negative order counts (negative_orders), replaced by the valid median of 278 (median_valid_orders = 278.0000); the column covers a single month only. |
-| restaurants_raw | is_chain | Whether the restaurant belongs to a chain | Yes or No in raw form; 1 or 0 after cleaning | Partner Growth | 89 de-duplicated rows hold a value other than exactly Yes or No (yes, Y, no, N), per the stdout of code/part_a.py; after mapping, 245 Tier-1 rows are chains (chain_restaurants). |
+| restaurants_raw | is_chain | Whether the restaurant belongs to a chain | Yes or No in raw form; 1 or 0 after cleaning | Partner Growth | 89 de-duplicated rows hold a value other than exactly Yes or No (yes, Y, no, N), per outputs/part_a_is_chain_check.txt (is_chain_not_exactly_yes_or_no = 89); after mapping, 245 Tier-1 rows are chains (chain_restaurants). |

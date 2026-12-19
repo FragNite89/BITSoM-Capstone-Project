@@ -26,6 +26,7 @@ code/
 outputs/
   fingerprint.txt
   part_a_results.txt
+  part_a_is_chain_check.txt  is_chain values other than exactly Yes or No (for the data dictionary)
   part_b_results.txt
   part_b_cuisine_table.csv
   part_b_tier_table.csv
@@ -89,7 +90,7 @@ Each script in code/ starts with `import sys` and `sys.path.insert(0, ".")`, so 
 What each step does:
 
 - generate_data.py writes data/restaurants_raw.csv and prints the row count (1665).
-- code/part_a.py writes outputs/fingerprint.txt and outputs/part_a_results.txt. It prints the fingerprint lines and the number of de-duplicated rows whose is_chain value is anything other than exactly Yes or No (89); that count feeds docs/data_dictionary.md.
+- code/part_a.py writes outputs/fingerprint.txt and outputs/part_a_results.txt. It also prints the fingerprint lines and the number of de-duplicated rows whose is_chain value is anything other than exactly Yes or No (89), and saves that count in outputs/part_a_is_chain_check.txt so the figure quoted in docs/data_dictionary.md traces to an output file.
 - code/part_b.py imports the cleaning function from code/part_a.py and writes outputs/part_b_results.txt and the three part_b CSV tables.
 - code/part_c.py imports the full-precision cuisine table from code/part_b.py and writes outputs/part_c_results.txt and outputs/part_c_scores.csv.
 
