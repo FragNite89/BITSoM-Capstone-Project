@@ -1,6 +1,6 @@
 # Guided run (run 1)
 
-Assistant: the same free-tier chat assistant, new chat. The first message pasted agent/agent_spec.md and agent/grounding_pack.md in full, followed by the question.
+Assistant: ChatGPT, free plan, in a new chat. The first message pasted agent/agent_spec.md and agent/grounding_pack.md in full, followed by the question.
 Date: 19 December 2026
 
 The message and the reply below are pasted verbatim.

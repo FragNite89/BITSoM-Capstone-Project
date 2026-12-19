@@ -1,6 +1,6 @@
 # Baseline run
 
-Assistant: a free-tier chat assistant in a browser, fresh chat, no specification and no grounding pack.
+Assistant: ChatGPT, free plan, in a browser, fresh chat, no specification and no grounding pack.
 Date: 19 December 2026
 
 The message and the reply below are pasted verbatim. Links inside the reply are part of the assistant's output and are not part of the submission.

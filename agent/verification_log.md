@@ -1,6 +1,6 @@
 # Verification log
 
-I checked the guided reply (agent/run_1.md) claim by claim against the committed outputs, then looked for defects across both replies (agent/baseline_run.md and agent/run_1.md). The final call stays with me, not the assistant.
+Both runs used the free plan of ChatGPT. I checked the guided reply (agent/run_1.md) claim by claim against the committed outputs, then looked for defects across both replies (agent/baseline_run.md and agent/run_1.md). The final call stays with me, not the assistant.
 
 ## Claims from the guided reply
 
